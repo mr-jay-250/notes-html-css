@@ -1,0 +1,106 @@
+/* button:hover {
+  background-color: coral;
+}
+
+button:active {
+  background-color: darkred;
+}
+
+input:focus {
+  border: 2px solid blue;
+}
+
+a:visited {
+  color: purple;
+}
+
+a:link {
+  color: rgb(255, 0, 0);
+} */
+
+
+
+/* Structural Pseudo-Classes */
+
+/* p:first-child {
+  color: #008000;
+}
+
+p:last-child {
+  color: red;
+}
+
+p:nth-child(2) {
+  color: blue;
+}
+
+p:only-child {
+  font-weight: bold;
+}
+
+div:empty {
+  background-color: yellow;
+  width: 100px;
+  height: 100px;
+} */
+
+
+
+/* Form State Pseudo-Classes */
+
+
+/* input:enabled {
+  background-color: lightgreen;
+}
+
+input:disabled {
+  background-color: lightgray;
+}
+
+input:required {
+  border: 2px solid red;
+}
+
+input:valid {
+  border: 2px solid green;
+}
+
+input:invalid {
+  border: 5px solid purple;
+}
+
+input:checked+label {
+  color: blue;
+} */
+
+
+
+/* Negation Pseudo-Class */
+
+/* p:not(.special) {
+  color: red;
+}
+
+h4:not(.heading) {
+  color: blue;
+}
+
+p.special {
+  color: orange;
+} */
+
+
+
+/* Other Special Pseudo-Classes */
+  
+/* :root {
+  color: purple;
+}
+
+#highlight:target {
+  background-color: yellow;
+}
+
+div:nth-of-type(2) {
+  color: red;
+} */

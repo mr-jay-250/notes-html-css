@@ -1,0 +1,88 @@
+/* .container {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(100px, 2fr));
+  grid-template-rows: repeat(2, 50px);
+  gap: 100px;
+  background-color: lightgray;
+}
+
+.item {
+  background-color: coral;
+  color: white;
+  padding: 10px;
+  text-align: center;
+} */
+
+/* 
+
+.container {
+  display: grid;
+  grid-template-columns: 100px 100px 50px;
+  grid-auto-rows: 50px;
+  gap: 5px;
+  background-color: #eee;
+}
+
+.item {
+  background-color: #3498db;
+  color: white;
+  text-align: center;
+  padding: 10px;
+} */
+
+
+
+
+
+
+
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  /* 3 columns, each 100px wide */
+  grid-template-rows: repeat(2, 100px);
+  /* 2 rows, each 100px high */
+  gap: 10px;
+  width: 350px;
+  height: 250px;
+  background-color: #eee;
+  border: 2px solid #333;
+  margin: 20px auto;
+}
+
+/* Grid item styles */
+.item {
+  background-color: #3498db;
+  color: white;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Alignment variations */
+.justify-items {
+  justify-items: center;
+  /* Horizontally center items in their cell */
+}
+
+.align-items {
+  align-items: center;
+  /* Vertically center items in their cell */
+}
+
+.justify-content {
+  justify-content: space-around;
+  /* Space between items horizontally */
+}
+
+.align-content {
+  align-content: space-evenly;
+  /* Space between items vertically */
+}
+
+.place-items {
+  place-items: center;
+  /* Centers both horizontally and vertically */
+}

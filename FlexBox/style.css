@@ -1,0 +1,60 @@
+.flex-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  height: 150px;
+  background-color: #e0f7fa;
+  padding: 20px;
+}
+
+.item {
+  background: #00796b;
+  color: white;
+  padding: 20px;
+  flex: 1;
+  margin: 5px;
+  text-align: center;
+}
+
+.item:nth-child(2) {
+  flex: 2;
+  /* Takes double space */
+}
+
+/* Media query for the mobile view */
+@media (max-width: 600px) {
+  .flex-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 50rem;
+    background-color: #e0f7fa;
+    padding: 20px;
+  }
+}
+
+
+
+
+
+
+
+.flex-tut {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  height: 120px;
+  background-color: #c8e6c9;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 30px;
+  width: 80px;
+  background-color: #388e3c;
+}
